@@ -116,8 +116,16 @@ def _run_single_aso_worker(row_tuple):
     # 4. Run Tool
     # -ss/-se bound the scan to the ASO's own start position; -se is the end of the last oligo.
     cmd = [
-        "OligoWalk", tmp_in_name, tmp_out_name, *_FLAGS, "-l", str(len(aso_seq)),
-        "-ss", str(expected_pos), "-se", str(expected_pos + len(aso_seq) - 1),
+        "OligoWalk",
+        tmp_in_name,
+        tmp_out_name,
+        *_FLAGS,
+        "-l",
+        str(len(aso_seq)),
+        "-ss",
+        str(expected_pos),
+        "-se",
+        str(expected_pos + len(aso_seq) - 1),
     ]
 
     my_env = os.environ.copy()
