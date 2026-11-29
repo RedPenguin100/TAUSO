@@ -11,7 +11,7 @@ logger = logging.getLogger(__name__)
 
 # Per run: the wide cache parquet on Zenodo + the index column it uses. Add a new entry
 # (e.g. "oligo_v2") to ship a new version; runs can share `index_col` across versions.
-ZENODO_FEATURES_RECORD = "23001575"
+ZENODO_FEATURES_RECORD = "24633887"
 FEATURE_CACHE_FILES = {
     "oligo": {
         "filename": "atlas_v3.parquet",
@@ -24,17 +24,17 @@ FEATURE_CACHE_FILES = {
 # record; fetched on demand by ensure_competition_cache when load_competition=True.
 ZENODO_COMPETITION_SHARDS = {
     "oligo": [
-        ("OW_Break_Target.parquet", "c8455fc6f9420d3d2ea43a84e96f8e2f"),
-        ("OW_Duplex.parquet", "0d0224d44f6f6153fd9d1f10179e01fa"),
-        ("OW_Intra_Oligo.parquet", "688e89bb556e340d7a4831901403b17e"),
-        ("OW_Overall.parquet", "bb532ac154abd6d584b96343e228130b"),
-        ("OW_Tm.parquet", "9de0d925f6a5ee2a4d18e3162439822e"),
-        ("PFRED_PLS.parquet", "bb3270d124b2e5c3e87440a11c48e5e2"),
-        ("PFRED_SVM.parquet", "aedc8af145cc2cedd2496d7884539ba2"),
-        ("miranda_energy.parquet", "16f71032d9a22b57c9b41e14fdebb67c"),
-        ("miranda_score.parquet", "3446b7dd4f150fc62b484b02e4306b86"),
+        ("OW_Break_Target.parquet", "cade3a4a20f5d174a77eda95506a52c6"),
+        ("OW_Duplex.parquet", "4c17b20545ef58f5dd7035af10f97394"),
+        ("OW_Intra_Oligo.parquet", "5b459d6b15531ecb254fc09a566a80b6"),
+        ("OW_Overall.parquet", "b221a2b567684f00bbfdbb102b5b6a73"),
+        ("OW_Tm.parquet", "73d19b9f2207be9dd8164d6791f6d41e"),
+        ("PFRED_PLS.parquet", "b67bfe2e73cb6d9150306f5431e386c8"),
+        ("PFRED_SVM.parquet", "87c0c83c14f11ce6441369ab6aadb7ae"),
+        ("miranda_energy.parquet", "2ca4c4d43dabf64e53ad752182b93320"),
+        ("miranda_score.parquet", "3368b5c2d2bdd85e4ebbbde08113a8f6"),
         ("oligo_ai_score.csv", "c1fc1f253b828321b6aa03c0b4b93d4d"),
-        ("sfold_accessibility.parquet", "ffed48f312f00ee4d19bab91887f3a82"),
+        ("sfold_accessibility.parquet", "023c2e7947362f719e9ad8f019ca113a"),
     ],
 }
 
